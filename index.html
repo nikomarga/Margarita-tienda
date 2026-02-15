@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARGARITA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-***" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="image/margaritaa.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <nav class="navbar bg-body-tertiary custom-navbar">
+            <div class="container-fluid">
+                <form class="d-flex" role="search">
+                    <div class="container">
+                    <!-- Icono de lupa usando FontAwesome dentro de un contenedor -->
+                        <div class="icon-container">
+                            <i class="fas fa-search custom-icon"></i>
+                            <input id="search-input" class="form-control me-2" type="search" placeholder="¿Que estás buscando?" aria-label="Search">
+                        </div>
+                    </div>
+                </form> 
+                <a class="navbar-brand highlighted-text"> MARGARITA</a>
+            </div>
+        </nav> 
+    <hr>
+    </header>
+    <main>
+        <div class="container text-center">
+            <div class="row">
+                <!-- Parte a la izquierda -->
+                <div class="col-md-2">
+                    <div class="container">
+                        <h5 class="text-center mb-3">Categoría</h5> 
+                    </div>
+                    <div class="text-start">
+                        <p class="Pcol1 selected" data-category="todo">Todo</p>
+                        <p class="Pcol1" data-category="boca">Boca</p>
+                        <p class="Pcol1" data-category="cabello">Cabello</p>
+                        <p class="Pcol1" data-category="cejas">Cejas</p>
+                        <p class="Pcol1" data-category="ojos">Ojos</p>
+                        <p class="Pcol1" data-category="pestañas">Pestañas</p>
+                        <p class="Pcol1" data-category="pinceles">Pinceles</p>
+                        <p class="Pcol1" data-category="skincare">Skincare</p>
+                        <p class="Pcol1" data-category="uñas">Uñas</p>
+                    </div>
+                    
+                    <hr>    
+                    <p class="datostelefono" >
+                        <a href="https://wa.me/3145264577" target="_blank">WhatsApp</a>
+                    </p>
+                    <p class="datosInstagram">
+                        <a href="https://www.instagram.com/nikolemargarita/" target="_blank">Margarita</a> 
+                    </p>
+                </div>
+                <!-- Parte a la derecha -->
+                <div class="col-md-10">
+                    <div class="search-result" id="search-result">
+                        <div class="row" id="productos-container">
+                            <!--
+                            <div class="col-md-4 mb-4" data-category="boca">
+                                <div class="card">
+                                    <img src="image/labial.jpg" class="card-img-top" alt="Labial">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Gloss frutal</h5>
+                                        <p class="card-descripcion" >Labiales que aportan brillo y color.</p>
+                                        <p class="card-price">$15.000cop</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4" data-category="boca">
+                                <div class="card">
+                                    <img src="image/labial2.jpg" class="card-img-top" alt="Labial">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Gloss Jelly wow</h5>
+                                        <p class="card-descripcion" >Lindos labiales de alto brillo.</p>
+                                        <p class="card-price">$11.000cop</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4" data-category="cabello">
+                                <div class="card">
+                                    <img src="image/shampoo.jpg" class="card-img-top" alt="Shampoo">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Shampo con Aminoacidos</h5>
+                                        <p class="card-descripcion" >Shampo con nutrientes de aminoacidos. Aporta brillo y suavidad.</p>
+                                        <p class="card-price">$22.000cop</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4" data-category="ojos">
+                                <div class="card">
+                                    <img src="image/rimel.jpg" class="card-img-top" alt="Rímel">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Pestañina Sky</h5>
+                                        <p class="card-price">$17.000cop</p>
+                                        <p class="card-descripcion" >Pestañina de alto volumen, efecto muñeca.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4" data-category="cejas">
+                                <div class="card">
+                                    <img src="image/lapizCejas.jpg" class="card-img-top" alt="Lápiz de cejas">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Lápiz de cejas 3 en 1</h5>
+                                        <p class="card-price">$15.000cop</p>
+                                        <p class="card-descripcion" >Perfila tus cejas, peinalas y maquillalas. Perfecto para dejar tus cejas estupendas.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4" data-category="skincare">
+                                <div class="card">
+                                    <img src="image/cremaHIdratante.jpg" class="card-img-top" alt="Crema hidratante">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Crema hidratante Lancome</h5>
+                                        <p class="card-price">$20.000cop</p>
+                                        <p class="card-descripcion" >Crema hidratante para todo tipo de piel.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4" data-category="uñas">
+                                <div class="card">
+                                    <img src="image/estaltes.avif" class="card-img-top" alt="Esmalte de uñas">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Esmalte para uñas Mockup</h5>
+                                        <p class="card-price">$7.000cop</p>
+                                        <p class="card-descripcion" >Esmaltes de diversos colores de larga duración.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4" data-category="pinceles">
+                                <div class="card">
+                                    <img src="image/brochas.jpg" class="card-img-top" alt="brochas de maquillaje">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Brochas profesionales para maquillaje</h5>
+                                        <p class="card-price">$50.000cop</p>
+                                        <p class="card-descripcion">Kit de brochas para maquillaje profesional.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4" data-category="pinceles">
+                                <div class="card">
+                                    <img src="image/brochas2.jpg" class="card-img-top" alt="brochas de maquillaje">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Brochas para maquillaje</h5>
+                                        <p class="card-price">$23.000cop</p>
+                                        <p class="card-descripcion">Brochas individuales para maquillaje de ojos, cejas y labios.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+</body>
+</html> 
